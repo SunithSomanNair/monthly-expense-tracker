@@ -1,0 +1,124 @@
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin: 1rem 0;
+  background-color: #4b4b4b;
+  border-radius: 12px;
+  gap: 1.5rem;
+}
+
+.expense-item__main-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 1.5rem;
+}
+
+.expense-item__description {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: flex-end;
+  flex-flow: column-reverse;
+  justify-content: flex-start;
+  flex: 1;
+}
+
+.expense-item h2 {
+  color: #3a3a3a;
+  font-size: 1rem;
+  flex: 1;
+  margin: 0 1rem;
+  color: white;
+}
+
+.expense-item__price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background-color: #200674;
+  border: 1px solid white;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.expense-item__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.expense-item__btn {
+  background: none;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s;
+  color: white;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.expense-item__btn--delete {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.expense-item__btn--delete:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.expense-item__btn--delete {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+}
+
+.expense-item__btn--delete:hover {
+  background-color: #c82333;
+  border-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.delete-icon {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+@media (min-width: 580px) {
+  .expense-item__description {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 2rem;
+  }
+
+  .expense-item__description h2 {
+    font-size: 1.25rem;
+    margin: 0;
+  }
+
+  .expense-item__price {
+    font-size: 1.25rem;
+    padding: 0.5rem 1.5rem;
+    min-width: 100px;
+  }
+  
+  .expense-item__btn {
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
