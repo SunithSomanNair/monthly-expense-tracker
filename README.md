@@ -32,7 +32,7 @@ To run this project locally:
 
 ```bash
 # Clone this repository
-git clone https://github.com/your-username/monthly-expense-tracker.git
+git clone https://github.com/SunithSomanNair/monthly-expense-tracker.git
 
 # Navigate into the folder
 cd monthly-expense-tracker
